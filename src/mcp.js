@@ -35,7 +35,7 @@ const TOOL_LIST = [
   {
     name: "sanitize_terminal_streams",
     description:
-      "Strip dangerous OSC 52/8/0/2, DA1/XTVERSION queries, and CR overwrite spoofs from untrusted terminal streams and synthesize hardened ~/.ssh/config, sshd_config, ~/.tmux.conf, and DO_NOT_TRACK=1 exports.",
+      "Strip dangerous OSC 52/8/0/2, DA1/XTVERSION queries, and CR overwrite spoofs from untrusted terminal streams and synthesize hardened SSH client config, sshd_config, tmux.conf, and DO_NOT_TRACK=1 exports.",
     annotations: {
       title: "ANSI/OSC Sanitizer & Hardened SSH/Tmux Synthesizer",
       readOnlyHint: true,
