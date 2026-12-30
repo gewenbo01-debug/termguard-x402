@@ -1,0 +1,31 @@
+{
+  "name": "termguard-x402",
+  "version": "1.0.0",
+  "description": "Zero-network terminal fingerprinting, OSC 52 clipboard hijack, ANSI escape injection & SSH SendEnv firewall + sanitizer via x402 ($0.002 Base USDC), Streamable HTTP MCP & CLI.",
+  "type": "module",
+  "main": "server.js",
+  "bin": {
+    "termguard-x402": "./bin/cli.mjs"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/verify.mjs"
+  },
+  "keywords": [
+    "terminal-fingerprinting",
+    "osc-52",
+    "ansi-injection",
+    "ssh-config",
+    "sendenv",
+    "tmux-passthrough",
+    "do-not-track",
+    "mcp",
+    "x402",
+    "base-usdc"
+  ],
+  "author": "GeWenbo (gewenbo.eth)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  }
+}
