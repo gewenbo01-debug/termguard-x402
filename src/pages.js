@@ -145,7 +145,7 @@ export function renderHomePage() {
         <a href="#tester" class="btn">Audit SSH &amp; Terminal Free</a>
         <a href="#kit" class="btn btn-ghost">Self-Host $19 Kit (${kit.filesCount} Files)</a>
         <a href="${esc(HUB_URL)}?tier=starter#bundle-checkout" class="btn btn-ghost" target="_blank" rel="noopener">⚡ $9 Top-5 Starter Pack</a>
-        <a href="https://psyverse.fun/pay?sku=sovereign-ai&amp;src=termguard-x402#arsenal" class="btn btn-ghost" target="_blank" rel="noopener">All 116 Kits ($59)</a>
+        <a href="https://psyverse.fun/pay?sku=sovereign-ai&amp;src=termguard-x402#arsenal" class="btn btn-ghost" target="_blank" rel="noopener">All 118 Kits ($59)</a>
       </div>
     </section>
 
@@ -201,7 +201,7 @@ export function renderHomePage() {
     </section>
 
     <section class="card" id="kit">
-      <h2>Self-Host the $19 TermGuard Kit (${kit.filesCount} MIT Files) — or Start with $9 Top-5 / $59 All 116 Kits</h2>
+      <h2>Self-Host the $19 TermGuard Kit (${kit.filesCount} MIT Files) — or Start with $9 Top-5 / $59 All 118 Kits</h2>
       <p>Includes <code>termguard-audit.mjs</code>, <code>ansi-sanitizer.mjs</code>, <code>ssh-hardened.config</code>, <code>sshd-99-termguard.conf</code>, <code>tmux-hardened.conf</code>, <code>cli-telemetry-optout.env</code> &amp; <code>ci-term-gate.mjs</code>. Pay <strong>$19 USDC/USDT</strong> on Base, Arbitrum, Polygon, Ethereum, or Optimism to <code>${esc(PAY_TO_ADDRESS)}</code> (<code>gewenbo.eth</code>).</p>
       <div class="grid" style="margin-bottom:12px;">
         <div>
@@ -347,7 +347,7 @@ export function renderGuidePage(guide) {
       <div style="margin-top:20px;display:flex;flex-wrap:wrap;gap:12px;">
         <a href="/#tester" class="btn">Test TermGuard Free →</a>
         <a href="${esc(HUB_URL)}?tier=starter#bundle-checkout" class="btn btn-ghost" target="_blank" rel="noopener">$9 Top-5 Starter Pack</a>
-        <a href="https://psyverse.fun/pay?sku=sovereign-ai&amp;src=termguard-guide#arsenal" class="btn btn-ghost" target="_blank" rel="noopener">All 116 Kits ($59)</a>
+        <a href="https://psyverse.fun/pay?sku=sovereign-ai&amp;src=termguard-guide#arsenal" class="btn btn-ghost" target="_blank" rel="noopener">All 118 Kits ($59)</a>
       </div>
     </article>
     <script type="application/ld+json">${appJsonLd}</script>
