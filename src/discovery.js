@@ -250,7 +250,7 @@ ${TERMGUARD_GUIDES.map((g) => `- ${g.title}: ${baseUrl}/guides/${g.slug}`).join(
 
 ## Self-Host & Bundle
 - $19 MIT Kit (5-chain USDC/USDT or PayPal): ${baseUrl}/#kit
-- $9 Top-5 Starter & $59 All-119-Kit Bundle: ${HUB_URL}
+- $9 Top-5 Starter & $59 All-121-Kit Bundle: ${HUB_URL}
 - GitHub: ${GITHUB_REPO_URL}
 - Payment Portal: ${PAYMENT_PORTAL}
 - Treasury: ${PAY_TO_ADDRESS}
