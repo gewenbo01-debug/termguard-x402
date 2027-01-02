@@ -1,5 +1,7 @@
 # TermGuard x402 · Terminal Fingerprinting, OSC 52 Hijack & SSH SendEnv Firewall
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-gewenbo01-debug-termguard-x402-cdb771c2/badge.svg)](https://www.tensorblock.co/mcp/servers/github-gewenbo01-debug-termguard-x402-cdb771c2)
+
 Deterministic sub-5ms 10-rule firewall against terminal emulator fingerprinting (`DA1/DA2`, `XTVERSION`, `XTGETTCAP`, `OSC 10/11`), OSC 52 clipboard exfiltration, OSC 8 hyperlink spoofing, SSH `SendEnv`/`ForwardAgent` leaks, tmux `allow-passthrough`, and CLI telemetry beacons — with deterministic ANSI/OSC sanitization and hardened SSH/tmux synthesis.
 
 ## Links
